@@ -20,8 +20,8 @@
 | 3) Permitir la opción de guardar|La fecha de terminación no puede ser menor o igual a la fecha inicial|
 
 ## Excepción.
-|Actor|Sistema|
+|Paso|Solución|
 |---------|---------------------------------|
-| 1) Seleccionar un país de la lista||
-| 2) Seleccionar la fecha de inicio y terminación de viaje|Validar que la fecha inicial no sea menor al día actual |
+| 1) Los datos no son vacios||
+| 2) Las fechas son consistentes |
 | 3) Permitir la opción de guardar|La fecha de terminación no puede ser menor o igual a la fecha inicial|

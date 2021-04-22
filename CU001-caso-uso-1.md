@@ -10,7 +10,7 @@
 |Requerimiento Base|RQ001|
 |Precondicion/es|Cargar los 192 paises para seleccionnar(En lista)|
 |PostConiciones/es|N/A|
-|Mocup||
+|Mocup|![pais-recoleccion y fechas](https://user-images.githubusercontent.com/79289703/115793066-18683500-a391-11eb-9d48-063cf67ea14a.PNG)|
 
 ## Flujo.
 |Actor|Sistema|

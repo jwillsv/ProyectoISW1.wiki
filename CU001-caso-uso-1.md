@@ -22,6 +22,6 @@
 ## Excepción.
 |Paso|Solución|
 |---------|---------------------------------|
-| 1) Los datos no son vacios||
-| 2) Las fechas son consistentes |
-| |La fecha de terminación no puede ser menor o igual a la fecha inicial|
+| 1) Los datos estan llenos| |
+| |Aparecer mensaje de error|
+| |Volver a la opción de llenar datos|

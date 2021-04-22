@@ -1,7 +1,7 @@
 ## Primer caso de uso Requerimiento.
 |Campo|Información|
 |---------|----------------------------------------------------|
-|Autor|Jason Stehen Wills Vargas|
+|Autor|Jason Stephen Wills Vargas|
 |Nombre|Almacenar un País de destino y la fecha inicial y la fecha de terminación de viaje|
 |Descripción||
 |Datos de entrada|Nombre de país, fecha de inicio de viaje, fecha de terminación de viaje|

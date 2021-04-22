@@ -10,3 +10,13 @@
 |Requerimiento Base|RQ001|
 |Precondicion/es|Cargar los 192 paises para seleccionnar(En lista)|
 |PostConiciones/es|N/A|
+|Mocup||
+
+%%% FLUJO.
+|Actor|Sistema|
+|---------|---------------------------------|
+| 1) Seleccionar un país de la lista||
+| 1) Seleccionar la fecha de inicio y terminación de viaje|Validar que la fecha inicial no sea menor al día actual |
+| 1) Permitir la opción de guardar|La fecha de terminación no puede ser menor o igual a la fecha inicial|
+
+

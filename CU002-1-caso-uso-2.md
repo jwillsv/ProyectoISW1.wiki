@@ -1,4 +1,4 @@
-## Primer caso de uso Requerimiento.
+## Primer caso de uso (Requerimiento 2).
 |Campo|Información|
 |---------|----------------------------------------------------|
 |Autor|Jason Stephen Wills Vargas|

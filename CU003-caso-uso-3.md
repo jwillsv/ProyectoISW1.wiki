@@ -1,4 +1,4 @@
-## Primer caso de uso (Requerimiento 2).
+## Tercer caso de uso (Requerimiento 3).
 |Campo|Información|
 |---------|----------------------------------------------------|
 |Autor|Jason Stephen Wills Vargas|

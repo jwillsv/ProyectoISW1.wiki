@@ -8,14 +8,14 @@
 |Datos de salida|Nombre del inqulino|
 |Actor|Usuario|
 |Requerimiento Base|RQ003|
-|Precondicion/es|Mostrar la lista vacia de integrantesque llevaran equipaje|
-|PostConiciones/es|Mostrar los nombres de los inqulinos|
+|Precondicion/es|Mostrar las tablas de los gastos del viaje vacios (Recuerdos, lugares, equipaje)|
+|PostConiciones/es|Ninguna|
 |Mocup|![pais-recoleccion y fechas](https://user-images.githubusercontent.com/79289703/115793066-18683500-a391-11eb-9d48-063cf67ea14a.PNG)|
 
 ## Flujo.
 |Actor|Sistema|
 |---------|---------------------------------|
-| 1) Colocar el nombre del recuerdo y lugar|Validar que sea una cadena|
+| 1) Colocar el nombre del lugar o recuerdo|Validar que sea una cadena|
 |2) Colocar los gastos de los lugares y recuerdos a visitar |Validar que sea un número|
 |||Validar que todos los datos esten llenos|
 

@@ -2,7 +2,7 @@
 |Campo|Información|
 |---------|----------------------------------------------------|
 |Autor|Jason Stephen Wills Vargas|
-|Nombre|Almacenar los gastos reales del viaje para comparar con los propuestos|
+|Nombre|Almacenar los gastos a proponer para el viaje|
 |Descripción||
 |Datos de entrada|nombre de la actividad, gasto de la actividad, valor de los pasajes, valor del equipaje, nombre del recuerdo, gasto del recuerdo|
 |Datos de salida|Nombre del inqulino|

@@ -17,7 +17,7 @@
 |---------|---------------------------------|
 | 1) Colocar el nombre del lugar o recuerdo|Validar que sea una cadena|
 |2) Colocar los gastos de los lugares y recuerdos a visitar |Validar que sea un número|
-|||Validar que todos los datos esten llenos|
+||Validar que todos los datos esten llenos|
 
 ## Excepción.
 |Paso|Solución|

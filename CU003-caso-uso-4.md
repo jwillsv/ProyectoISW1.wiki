@@ -19,7 +19,7 @@
 |2) Asignar los costos de los pasajes, hospedaje, equipaje (Por cada integrante), lugares y recuerdos|Debe reconocer los nombres como cadenas|
 ||Los costos deben reconocerse como valores punto flotante|
 ||Los casillas de pasajes y hospedaje deben estan llenos|
-||Los casillas de pasajes y hospedaje deben estan llenos|
+||En los lugares, recuerdos y equipaje (Caso de los costos) no deben estar vacios|
 
 ## Excepción.
 |Paso|Solución|

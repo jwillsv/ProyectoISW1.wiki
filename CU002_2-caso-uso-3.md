@@ -18,10 +18,3 @@
 |1) Ver los integrantes con el peso total|Validar que sea un nombre|
 ||Validar que sea un valor flotante|
 ||Determinar si el equipaje no excede el peso máximo (23 kg)|
-
-## Excepción.
-|Paso|Solución|
-|---------|---------------------------------|
-| 1) Los datos estan llenos| |
-| |Aparecer mensaje de error|
-| |Volver a la opción de llenar datos|

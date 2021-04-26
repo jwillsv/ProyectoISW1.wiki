@@ -7,5 +7,5 @@
 |[CU003](./CU003-caso-uso-4)|Añadir los gastos totales del viaje a hacer|Alta|
 |[CU004](./CU004-caso-uso-5)|Añadir los gastos reales del viaje realizado|Alta|
 |[CU005](./CU005-caso-uso-6)|Sugerencias de paises para el viaje|Baja|
-|[CU006](./CU006-caso-uso-7)|Modificar plan de viajes seleccionado|Alta|
-|[CU007](./CU004-caso-uso-4)|Añadir los gastos reales del viaje|Alta|
+|[CU006](./CU006-caso-uso-7)|Modificar plan de viajes seleccionado|Media|
+|[CU007](./CU004-caso-uso-4)|Ingreso de Usuario|Alta|

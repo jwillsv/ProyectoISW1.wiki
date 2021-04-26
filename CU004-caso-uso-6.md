@@ -15,4 +15,5 @@
 ## Flujo.
 |Actor|Sistema|
 |---------|---------------------------------|
+||Mostrar una ventana adicional donde presente la imagen del país con sus actividades recomendadas|
 |||

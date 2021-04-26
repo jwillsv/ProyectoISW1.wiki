@@ -7,7 +7,7 @@
 |Datos de entrada|Valor real de los pasajes, valor real del hospedaje, valor real del lugar, valor real del recuerdo|
 |Datos de salida|Ninguno|
 |Actor|Usuario|
-|Requerimiento Base|RQ003|
+|Requerimiento Base|RQ004|
 |Precondicion/es|Mostrar las casillas de los pasajes y hospedaje vacios, los nombres de los lugares, recuerdos e integrantes de los equipajes respectivos deben aparecer dentro de las tablas; con las casillas de los gastos vacios|
 |PostConiciones/es|Guardar la información dentro de un archivo de texto|
 |Mocup|![pais-recoleccion y fechas](https://user-images.githubusercontent.com/79289703/115793066-18683500-a391-11eb-9d48-063cf67ea14a.PNG)|

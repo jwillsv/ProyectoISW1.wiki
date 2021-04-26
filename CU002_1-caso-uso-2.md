@@ -3,7 +3,7 @@
 |---------|----------------------------------------------------|
 |Autor|Jason Stephen Wills Vargas|
 |Nombre|Almacenar los integrantes y el peso del equipaje de cada uno del viaje propuesto|
-|Descripción|Mostrar dentro de una pantalla, los integrantes que llevaran equipaje (Denotado por el nombre del integrante)|
+|Descripción|Persistir la cantidad deintegrantes que llevaran equipaje (Denotado por el nombre del integrante)|
 |Datos de entrada|Nombre del inquilino, peso total del equipaje|
 |Datos de salida|Nombre del inquilino, peso total del equipaje|
 |Actor|Usuario|

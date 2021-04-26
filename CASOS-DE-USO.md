@@ -8,4 +8,4 @@
 |[CU004](./CU004-caso-uso-5)|Añadir los gastos reales del viaje realizado|Alta|
 |[CU005](./CU005-caso-uso-6)|Sugerencias de paises para el viaje|Baja|
 |[CU006](./CU006-caso-uso-7)|Modificar plan de viajes seleccionado|Media|
-|[CU007](./CU004-caso-uso-4)|Ingreso de Usuario|Alta|
+|[CU007](./CU007-caso-uso-7)|Ingreso de Usuario|Alta|

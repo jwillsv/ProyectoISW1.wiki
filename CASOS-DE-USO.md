@@ -9,4 +9,4 @@
 |[CU005](./CU005-caso-uso-6)|Sugerencias de paises para el viaje|Baja|
 |[CU006](./CU006-caso-uso-7)|Modificar plan de viajes seleccionado|Media|
 |[CU007_1](./CU007_1-caso-uso-8)|Ingreso de Usuario|Alta|
-|[CU007_2](./CU007_1-caso-uso-9)|Crear Usuario|Alta|
+|[CU007_2](./CU007_2-caso-uso-9)|Crear Usuario|Alta|

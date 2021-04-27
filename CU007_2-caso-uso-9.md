@@ -4,13 +4,13 @@
 |Autor|Jason Stephen Wills Vargas|
 |Nombre|Creación del usuario|
 |Descripción|Sección que permite la creación de nuevos usuarios para acceder a la aplicación del plan de viajes|
-|Datos de entrada|Nombre del usuario, contraseña del usuario|
+|Datos de entrada|Nombre del usuario, contraseña del usuario, Verificación de la contraseña|
 |Datos de salida|Ninguno|
 |Actor|Usuario|
 |Requerimiento Base|RQ007|
 |Precondicion/es|Las casillas del nombre y la contraseña y la verificación de este estan vacias|
 |PostConiciones/es|Debe generarse el usuario para poder entrar a la aplicación|
-|Mocup|![pais-recoleccion y fechas](https://user-images.githubusercontent.com/79289703/115793066-18683500-a391-11eb-9d48-063cf67ea14a.PNG)|
+|Mocup|Muestra la pantalla de creación de usuario (Nombre y contraseña con su verificación de este último)![req72](https://user-images.githubusercontent.com/79289703/116187613-75dee780-a6eb-11eb-93a8-d1b9bb44f240.PNG)|
 
 ## Flujo.
 |Actor|Sistema|

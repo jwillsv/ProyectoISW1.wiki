@@ -10,7 +10,7 @@
 |Requerimiento Base|RQ005|
 |Precondicion/es|Deben estar dentro del listado de los 192 paises (Requerimiento 1), los 5 paises recomandados|
 |PostConiciones/es|Presentar la imagen del país dentro de un recuadro, con 5 actividades recomendadas con el precio correspondiente |
-|Mocup|![pais-recoleccion y fechas](https://user-images.githubusercontent.com/79289703/115793066-18683500-a391-11eb-9d48-063cf67ea14a.PNG)|
+|Mocup|Presenta en un mrco, el país y las actividades con su precio (en pesos) ![req5](https://user-images.githubusercontent.com/79289703/116186426-3adbb480-a6e9-11eb-9e60-756a18149c6e.PNG)|
 
 ## Flujo.
 |Actor|Sistema|

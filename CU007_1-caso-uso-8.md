@@ -10,7 +10,7 @@
 |Requerimiento Base|RQ007|
 |Precondicion/es|Las casillas del nombre y la contraseña estan vacias|
 |PostConiciones/es|Ninguno|
-|Mocup|![pais-recoleccion y fechas](https://user-images.githubusercontent.com/79289703/115793066-18683500-a391-11eb-9d48-063cf67ea14a.PNG)|
+|Mocup|Muestra el login para entrar a la aplicación (Desde el nombre y usuario)![req71](https://user-images.githubusercontent.com/79289703/116187153-9c505300-a6ea-11eb-911a-3bced05436b9.PNG)|
 
 ## Flujo.
 |Actor|Sistema|

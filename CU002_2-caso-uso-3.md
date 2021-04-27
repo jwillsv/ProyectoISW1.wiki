@@ -10,7 +10,7 @@
 |Requerimiento Base|RQ002|
 |Precondicion/es|Mostrar la lista vacia de integrantes que llevaran un equipaje|
 |PostConiciones/es|Mostrar los nombres y el peso total del equipaje dentro de la lista|
-|Mocup|![pais-recoleccion y fechas](https://user-images.githubusercontent.com/79289703/115793066-18683500-a391-11eb-9d48-063cf67ea14a.PNG)|
+|Mocup|Muestra los integrantes y los pesos totales de los equipajes de cada uno ![req22](https://user-images.githubusercontent.com/79289703/116185872-16cba380-a6e8-11eb-88ed-8087891059f3.PNG)|
 
 ## Flujo.
 |Actor|Sistema|

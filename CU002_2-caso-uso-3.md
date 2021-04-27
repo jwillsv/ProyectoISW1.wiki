@@ -15,6 +15,4 @@
 ## Flujo.
 |Actor|Sistema|
 |---------|---------------------------------|
-|1) Ver los integrantes con el peso total|Validar que sea un nombre|
-||Validar que sea un valor flotante|
-||Determinar si el equipaje no excede el peso máximo (23 kg)|
+|1) Ver los integrantes con el peso total|Mostrar el nombre del integrante y el peso del equipaje|

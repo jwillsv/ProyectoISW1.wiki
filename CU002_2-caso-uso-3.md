@@ -15,4 +15,4 @@
 ## Flujo.
 |Actor|Sistema|
 |---------|---------------------------------|
-||Mostrar el nombre del integrante y el peso del equipaje dentro|
+||Mostrar el nombre del integrante y el peso del equipaje que trae|

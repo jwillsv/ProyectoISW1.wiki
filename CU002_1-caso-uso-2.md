@@ -9,7 +9,7 @@
 |Actor|Usuario|
 |Requerimiento Base|RQ002|
 |Precondicion/es|Mostrar la lista vacia de integrantes que llevaran un equipaje|
-|PostConiciones/es|Mostrar los nombres y los pesos de equipaje de los integrantes del viaje|
+|PostConiciones/es|Mostrar los nombres y los pesos de equipaje de los integrantes del viaje (Despues de registrar integrante)|
 |Mocup| Muestra el nombre del integrante a digitar y el peso totla del equipaje ![req2](https://user-images.githubusercontent.com/79289703/116185563-7a090600-a6e7-11eb-8bf7-6f1f99603943.PNG)|
 
 ## Flujo.

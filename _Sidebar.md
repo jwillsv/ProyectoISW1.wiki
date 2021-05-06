@@ -1,3 +1,3 @@
 -[[Requerimientos]]
 -[[Casos de uso]]
--[Repositorio](/_Opciones/inicio)
+-[Repositorio](/_sidebar/inicio)

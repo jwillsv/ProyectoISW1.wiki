@@ -2,7 +2,7 @@
 |Campo|Información|
 |---------|----------------------------------------------------|
 |Autor|Jason Stephen Wills Vargas|
-|Nombre|Almacenar los integrantes y el peso del equipaje de cada uno del viaje propuesto|
+|Nombre|Almacenar los integrantes y el peso del equipaje de cada uno para el viaje propuesto|
 |Descripción|Persistir la cantidad deintegrantes que llevaran equipaje (Denotado por el nombre del integrante)|
 |Datos de entrada|Nombre del Integrante, peso total del equipaje|
 |Datos de salida|Ninguno|

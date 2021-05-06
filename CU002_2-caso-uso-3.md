@@ -4,11 +4,11 @@
 |Autor|Jason Stephen Wills Vargas|
 |Nombre|Mostrar integrantes que llevaran equipaje|
 |Descripción|Mostrar dentro de una pantalla, los integrantes que llevaran equipaje, incluyendo el peso de este|
-|Datos de entrada|Nombre del integrante, peso total del equipaje|
+|Datos de entrada|Ninguno|
 |Datos de salida|Nombre del integrante, peso total del equipaje|
 |Actor|Usuario|
 |Requerimiento Base|RQ002|
-|Precondicion/es|Mostrar la lista vacia de integrantes que llevaran un equipaje|
+|Precondicion/es|Mostrar la lista vacia de integrantes que llevaran un equipaje (Antes de empezar de agregar integrantes)|
 |PostConiciones/es|Mostrar los nombres y el peso total del equipaje dentro de la lista|
 |Mocup|Muestra los integrantes y los pesos totales de los equipajes de cada uno ![req22](https://user-images.githubusercontent.com/79289703/116185872-16cba380-a6e8-11eb-88ed-8087891059f3.PNG)|
 

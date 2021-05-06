@@ -1,3 +1,3 @@
--[[Requerimientos]]
--[[Casos de uso]]
--[Repositorio](/_sidebar/inicio)
+- [[Requerimientos]]
+- [[Casos de uso]]
+- [Repositorio](/_sidebar/inicio)

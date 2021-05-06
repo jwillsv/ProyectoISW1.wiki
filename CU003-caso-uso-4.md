@@ -5,7 +5,7 @@
 |Nombre|Asignar los gastos posibles del viaje (Valor de pasajes, hospedaje, visita de lugares turisticos y los recuerdos del viaje)|
 |Descripción|Persistir la información de los gastos que se aplicaran dentro del viaje, indicando el valor de los pasajes y hospedaje, los lugares donde va a ir, los recuerdos que va a comprar. La información debe guardarse dentro de un archivo de texto |
 |Datos de entrada|Valor de los pasajes, valor del hospedaje, nombre del lugar, valor del lugar, nombre del recuerdo, valor del recuerdo|
-|Datos de salida|Ninguno|
+|Datos de salida|Valor de los pasajes, valor del hospedaje, nombre del lugar, valor del lugar, nombre del recuerdo, valor del recuerdo (Guardados en un archivo txt)|
 |Actor|Usuario|
 |Requerimiento Base|RQ003|
 |Precondicion/es|Mostrar las casillas de los pasajes y hospedaje vacios, las tablas de los costos de los lugares y recuerdos y el equipaje de los integrantes vacios (El listado de los integrantes debe aparecer cuando inicie esta ventana) y presentar el listado del tipo de vehiculo en el que irá|

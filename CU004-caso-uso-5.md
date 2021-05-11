@@ -18,6 +18,7 @@
 |1) Asignar los costos de los pasajes, hospedaje, equipaje (Por cada integrante), lugares y recuerdos||
 |2) Terminar el proceso de comparaciones de gastos del plan propuestos|Los costos deben reconocerse como valores punto flotante|
 ||Validar que todas las casillas deben estar llenas|
+||Guardar la información: Gastos del hospedaje y pasaje, gastos de los pesos del equipaje (Por integrante) y los nombres y gastos de los lugares y recuerdos del país |
 
 
 ## Excepción.

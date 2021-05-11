@@ -16,4 +16,4 @@
 |Actor|Sistema|
 |---------|---------------------------------|
 |Añadir integrantes con el peso de equipaje|Mostrar el nombre del integrante y el peso del equipaje que trae|
-|Seguir a la siguiente pagina de registro del plan||
+|Seguir a la siguiente pagina de creación del plan|Guardar la información de ls integrantes y los pesos de los equipajes de cada uno|

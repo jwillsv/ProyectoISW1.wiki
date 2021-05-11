@@ -15,4 +15,4 @@
 ## Flujo.
 |Actor|Sistema|
 |---------|---------------------------------|
-||Mostrar una ventana adicional donde presente la imagen del país con sus actividades recomendadas|
+||Mostrar con base al país recomendado, la imagen del país con sus actividades recomendadas y los respectivos precios sobre estos|

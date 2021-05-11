@@ -10,7 +10,7 @@
 |Requerimiento Base|RQ003|
 |Precondicion/es|Mostrar las casillas de los pasajes y hospedaje vacios, las tablas de los costos de los lugares y recuerdos y el equipaje de los integrantes vacios (El listado de los integrantes debe aparecer cuando inicie esta ventana) y presentar el listado del tipo de vehiculo en el que irá|
 |PostConiciones/es|Guardar la información dentro de un archivo de texto|
-|Mocup|Muestra las casillas y las tablas para nombrar las actividades, recuerdos, y los gastos en general del viaje![req3](https://user-images.githubusercontent.com/79289703/116186173-b5f09b00-a6e8-11eb-84b3-1a43d86d762a.PNG)|
+|Mocup|Muestra las casillas y las tablas para nombrar las actividades, recuerdos, y los gastos en general del viaje![CO3](https://user-images.githubusercontent.com/79289703/117853244-cdce3000-b24d-11eb-9f23-8fd13b44ec1d.PNG))|
 
 ## Flujo.
 |Actor|Sistema|

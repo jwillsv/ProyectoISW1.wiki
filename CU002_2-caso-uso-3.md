@@ -5,7 +5,7 @@
 |Nombre|Mostrar integrantes que llevaran equipaje|
 |Descripción|Mostrar dentro de una pantalla, los integrantes que llevaran equipaje, incluyendo el peso de este|
 |Datos de entrada|Ninguno|
-|Datos de salida|Ninguno|
+|Datos de salida|Integrantes (Lista), pesos (Lista)|
 |Actor|Usuario|
 |Requerimiento Base|RQ002|
 |Precondicion/es|Mostrar la lista vacia de integrantes que llevaran un equipaje (Antes de empezar de agregar integrantes)|

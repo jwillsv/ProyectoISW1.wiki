@@ -4,12 +4,12 @@
 |Autor|Jason Stephen Wills Vargas|
 |Nombre|Almacenar un País de destino y la fecha inicial y la fecha de terminación de viaje|
 |Descripción|Establecer las fechas de inicio y fin del viaje, seleccionando un país que vaya escoger como destino|
-|Datos de entrada|Nombre de país (Lista), fecha de inicio de viaje, fecha de terminación de viaje|
+|Datos de entrada|Nombre de país (Lista), fecha de inicio de viaje, fecha de terminación de viaje (Guardado en un archivo de texto)|
 |Datos de salida|Nombre de país, fecha de inicio de viaje, fecha de terminación de viaje (Guardados en un archivo.txt)|
 |Actor|Usuario|
 |Requerimiento Base|RQ001|
-|Precondicion/es|Cargar los 20 paises para seleccionnar(En lista)|
-|PostConiciones/es|Sigue a la siguiente pagina (Integrantes y equipaje)|
+|Precondicion/es|Cargar los 20 paises para seleccionnar(En lista) y las casillas de las fechas de inicio y fin del viaje deben estar vacias|
+|PostConiciones/es|Guarda la información en un archivo de texto, Sigue a la siguiente pagina (Integrantes y equipaje)|
 |Mocup|![req1](https://user-images.githubusercontent.com/79289703/116184971-57c2b880-a6e6-11eb-80e2-d735d93ca369.PNG)|
 
 ## Flujo.

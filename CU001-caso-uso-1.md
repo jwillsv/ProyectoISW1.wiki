@@ -5,7 +5,7 @@
 |Nombre|Almacenar un País de destino y la fecha inicial y la fecha de terminación de viaje|
 |Descripción|Establecer las fechas de inicio y fin del viaje, seleccionando un país que vaya escoger como destino|
 |Datos de entrada|Nombre de país (Lista), fecha de inicio de viaje, fecha de terminación de viaje (Guardado en un archivo de texto)|
-|Datos de salida|Nombre de país, fecha de inicio de viaje, fecha de terminación de viaje (Guardados en un archivo.txt)|
+|Datos de salida|Ninguno|
 |Actor|Usuario|
 |Requerimiento Base|RQ001|
 |Precondicion/es|Cargar los 20 paises para seleccionnar(En lista) y las casillas de las fechas de inicio y fin del viaje deben estar vacias|

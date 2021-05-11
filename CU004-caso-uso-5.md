@@ -16,7 +16,7 @@
 |Actor|Sistema|
 |---------|---------------------------------|
 |1) Asignar los costos de los pasajes, hospedaje, equipaje (Por cada integrante), lugares y recuerdos||
-||Los costos deben reconocerse como valores punto flotante|
+|2) Terminar el proceso de comparaciones de gastos del plan propuestos|Los costos deben reconocerse como valores punto flotante|
 ||Todas las casillas deben estar llenas|
 
 

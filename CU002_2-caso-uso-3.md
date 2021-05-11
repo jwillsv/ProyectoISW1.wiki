@@ -15,4 +15,5 @@
 ## Flujo.
 |Actor|Sistema|
 |---------|---------------------------------|
-||Mostrar el nombre del integrante y el peso del equipaje que trae|
+|Añadir integrantes con el peso de equipaje|Mostrar el nombre del integrante y el peso del equipaje que trae|
+|Seguir a la siguiente pagina de registro del plan||

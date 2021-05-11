@@ -5,7 +5,7 @@
 |Nombre|Almacenar los integrantes y el peso del equipaje de cada uno para el viaje propuesto|
 |Descripción|Persistir la cantidad de integrantes que llevaran equipaje (Denotado por el nombre del integrante)|
 |Datos de entrada|Nombre del Integrante, peso total del equipaje|
-|Datos de salida|Nombre del Integrante, peso total del equipaje|
+|Datos de salida|Nombre del Integrante, peso total del equipaje (Guardado en un archivo de texto)|
 |Actor|Usuario|
 |Requerimiento Base|RQ002|
 |Precondicion/es|Las casillas de peso y equipaje deben estar vacias|
@@ -17,7 +17,7 @@
 |---------|---------------------------------|
 | 1) Colocar el nombre del integrante|Validar que sea un nombre|
 | 2) Colocar el peso total del equipaje del integrante |Validar que sea un valor flotante|
-||Determinar si el equipaje no excede el peso máximo (23 kg); Si es así, debe agregarse dentro del valor total del equipaje  $120000|
+||Determinar si el equipaje no excede el peso máximo (23 kg); Si es así, debe agregarse dentro del valor total del equipaje  $120000 adicionales|
 
 ## Excepción.
 |Paso|Solución|

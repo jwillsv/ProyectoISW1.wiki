@@ -17,7 +17,7 @@
 |---------|---------------------------------|
 | 1) Colocar el nombre del integrante|Validar que sea un nombre|
 | 2) Colocar el peso total del equipaje del integrante |Validar que sea un valor flotante|
-||Determinar si el equipaje no excede el peso máximo (23 kg); Si es así, debe agregarse dentro del valor total del equipaje  $120000 adicionales|
+|3) Terminar proceso de añadir integrantes|Determinar si el equipaje no excede el peso máximo (23 kg); Si es así, debe agregarse dentro del valor total del equipaje  $120000 adicionales|
 
 ## Excepción.
 |Paso|Solución|

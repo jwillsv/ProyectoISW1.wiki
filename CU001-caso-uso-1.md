@@ -9,7 +9,7 @@
 |Actor|Usuario|
 |Requerimiento Base|RQ001|
 |Precondicion/es|Cargar los 20 paises para seleccionnar(En lista)|
-|PostConiciones/es|N/A|
+|PostConiciones/es|Sigue a la siguiente pagina (Integrantes y equipaje)|
 |Mocup|![req1](https://user-images.githubusercontent.com/79289703/116184971-57c2b880-a6e6-11eb-80e2-d735d93ca369.PNG)|
 
 ## Flujo.

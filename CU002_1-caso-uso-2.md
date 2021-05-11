@@ -8,15 +8,15 @@
 |Datos de salida|Nombre del Integrante, peso total del equipaje|
 |Actor|Usuario|
 |Requerimiento Base|RQ002|
-|Precondicion/es|Mostrar la lista vacia de integrantes que llevaran un equipaje|
+|Precondicion/es|Las casillas de peso y equipaje deben estar vacias|
 |PostConiciones/es|Mostrar los nombres y los pesos de equipaje de los integrantes del viaje (Despues de registrar integrante)|
-|Mocup| Muestra el nombre del integrante a digitar y el peso totla del equipaje ![req2](https://user-images.githubusercontent.com/79289703/116185563-7a090600-a6e7-11eb-8bf7-6f1f99603943.PNG)|
+|Mocup| Muestra el nombre del integrante a digitar y el peso total del equipaje ![req2](https://user-images.githubusercontent.com/79289703/116185563-7a090600-a6e7-11eb-8bf7-6f1f99603943.PNG)|
 
 ## Flujo.
 |Actor|Sistema|
 |---------|---------------------------------|
 | 1) Colocar el nombre del integrante|Validar que sea un nombre|
-| 2) Colocar el peso total del integrante |Validar que sea un valor flotante|
+| 2) Colocar el peso total del equipaje del integrante |Validar que sea un valor flotante|
 ||Determinar si el equipaje no excede el peso máximo (23 kg); Si es así, debe agregarse dentro del valor total del equipaje  $120000|
 
 ## Excepción.

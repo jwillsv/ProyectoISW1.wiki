@@ -5,7 +5,7 @@
 |Nombre|Almacenar los integrantes y el peso del equipaje de cada uno para el viaje propuesto|
 |Descripción|Persistir la cantidad de integrantes que llevaran equipaje (Denotado por el nombre del integrante)|
 |Datos de entrada|Nombre del Integrante, peso total del equipaje|
-|Datos de salida|Nombre del Integrante, peso total del equipaje (Guardado en un archivo de texto)|
+|Datos de salida|Ninguno|
 |Actor|Usuario|
 |Requerimiento Base|RQ002|
 |Precondicion/es|Las casillas de peso y equipaje deben estar vacias|

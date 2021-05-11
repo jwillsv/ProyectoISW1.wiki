@@ -9,7 +9,7 @@
 |Actor|Usuario|
 |Requerimiento Base|RQ007|
 |Precondicion/es|Las casillas del nombre y la contraseña estan vacias|
-|PostConiciones/es|Ninguno|
+|PostConiciones/es|Entrar a la plataforma de la aplicación|
 |Mocup|Muestra el login para entrar a la aplicación (Desde el nombre y usuario)![req71](https://user-images.githubusercontent.com/79289703/116187153-9c505300-a6ea-11eb-911a-3bced05436b9.PNG)|
 
 ## Flujo.

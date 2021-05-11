@@ -18,6 +18,7 @@
 |1) Asignar el nombre de usuario|Validar que sea un nombre|
 |2) Asignar la contraseña del usuario|Validar que sea una cadena|
 |3) Sen enceuntra la opción de crear usuario si no esta registrado dentro del sistema|Validar que todos los campos esten llenos|
+|4) Validar los datos para leer la plataforma |Validar que todos los campos esten llenos|
 
 ## Excepción.
 |Paso|Solución|

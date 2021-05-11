@@ -4,7 +4,7 @@
 |Autor|Jason Stephen Wills Vargas|
 |Nombre|Sugerir los mejores paises para el viaje|
 |Descripción|Mostrar al usuario cuando seleccione un país de destino recomendado (Estados Unidos, Francia, Rusia, Alemania y España ), Muestre la imagen del pais en un recuadro, colocando 5 actividades recomendadas con sus respectivos precios|
-|Datos de entrada|paises (Lista)|
+|Datos de entrada|Nombre de país (Lista)|
 |Datos de salida|Ninguno|
 |Actor|Usuario|
 |Requerimiento Base|RQ005|

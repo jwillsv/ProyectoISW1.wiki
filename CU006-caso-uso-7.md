@@ -2,7 +2,7 @@
 |Campo|Información|
 |---------|----------------------------------------------------|
 |Autor|Jason Stephen Wills Vargas|
-|Nombre|Limpiar el archivo de texto para ingresar nuevos datos y permitir la modificación de un plan|
+|Nombre|Permitir Limpiar el archivo de texto para ingresar nuevos datos y modificar un plan|
 |Descripción|Tener la opción de limpiar el archivo de texto de plan de viajes para volver a ingresar los gastos propuestos. Por otro lado permite la modificación del plan de viajes|
 |Datos de entrada|Ninguno|
 |Datos de salida|Ninguno|
@@ -10,7 +10,7 @@
 |Requerimiento Base|RQ006|
 |Precondicion/es|Mostrar el listado de los planes de viajes creados, Teniendo la opción de limpiar el archivo de texto y la opción de modificar viajes|
 |PostConiciones/es|N/A|
-|Mocup|Muestra la tabla con los respectivos planes de viajes, permitiendo modificar, y hacer la comparación (Gastos reales)![CO6](https://user-images.githubusercontent.com/79289703/117894394-db9da880-b281-11eb-87fe-6b4be929e744.PNG)|
+|Mocup|Muestra la tabla con los respectivos planes de viajes, permitiendo modificar, y hacer la comparación (Gastos reales)![CO6](https://user-images.githubusercontent.com/79289703/117894588-451db700-b282-11eb-9b30-dca5ff414923.PNG)|
 
 ## Flujo.
 |Actor|Sistema|

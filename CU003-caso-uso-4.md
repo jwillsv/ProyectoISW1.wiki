@@ -17,13 +17,13 @@
 |---------|---------------------------------|
 |1) Seleccionar el tipo de vehiculo al que irá ||
 |2) Asignar los costos de los pasajes, hospedaje, equipaje (Por cada integrante), lugares y recuerdos|Debe reconocer los nombres como cadenas|
-||Los costos deben reconocerse como valores punto flotante|
+|3) Terminar proceso del plan (Caso gastos propuestos)|Los costos deben reconocerse como valores punto flotante|
 ||Los casillas de pasajes y hospedaje deben estan llenos|
 ||En los lugares, recuerdos y equipaje (Caso de los costos) no deben estar vacios|
 
 ## Excepción.
 |Paso|Solución|
 |---------|---------------------------------|
-| 1) Los datos estan llenos| |
+| 1) Los datos (Hospedaje y Pasajes deben estar llenos)| |
 | |Aparecer mensaje de error|
 | |Volver a la opción de llenar datos|

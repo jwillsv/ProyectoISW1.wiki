@@ -18,6 +18,7 @@
 | 1) Seleccionar un país de la lista||
 | 2) Seleccionar la fecha de inicio y terminación de viaje|Validar que la fecha inicial no sea menor al día actual |
 | 3) Pasar a la siguiente pagina del plan|La fecha de terminación no puede ser menor o igual a la fecha inicial|
+| |Guarda los datos que determino (Fechas y destino)|
 
 ## Excepción.
 |Paso|Solución|

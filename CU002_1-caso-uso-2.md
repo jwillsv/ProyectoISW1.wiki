@@ -23,5 +23,5 @@
 |Paso|Solución|
 |---------|---------------------------------|
 | 1) Los datos estan vacios| |
-| 2) El peso es puede ser una cadena|Aparecer mensaje de error|
-| 3) El nombre del integrante es un numero |Volver a la opción de llenar datos|
+| 2) El peso es una cadena|Aparecer mensaje de error|
+| 3) El nombre del integrante es un número |Volver a la opción de llenar datos|

@@ -16,13 +16,14 @@
 |Actor|Sistema|
 |---------|---------------------------------|
 | 1) Seleccionar un país de la lista||
-| 2) Seleccionar la fecha de inicio y terminación de viaje|Validar que la fecha inicial no sea menor al día actual |
-| 3) Pasar a la siguiente pagina del plan|La fecha de terminación no puede ser menor o igual a la fecha inicial|
-| |Guarda los datos que determino (Fechas y destino)|
+| 2) Seleccionar la fecha de inicio (Cualquier día)|Validar que la fecha inicial no sea menor al día actual |
+| 3) Seleccionar la fecha de fin del viaje (Cualquier día)|La fecha de terminación no puede ser menor o igual a la fecha inicial |
+| 4) Pasar a la siguiente pagina del plan|Guarda los datos que determino (Fechas y destino)|
+
 
 ## Excepción.
 |Paso|Solución|
 |---------|---------------------------------|
-| 1) Los datos estan vacios| |
-| 2) Las fecha de inicio es igual o menor al día actual|Aparecer mensaje de error|
-|3) Las fecha final no puede ser igual o menor a la fecha de inicio  |Aparecer mensaje de error|
+| 1) Los datos estan vacios||
+| 2) Las fecha de inicio es igual o menor al día actual|Aparecer mensaje de error y permitir el seguimiento de llenar datos|
+|3) Las fecha final no puede ser igual o menor a la fecha de inicio  |Aparecer mensaje de error y permitir el seguimiento de llenar datos|

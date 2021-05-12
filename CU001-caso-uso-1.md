@@ -23,6 +23,6 @@
 ## Excepción.
 |Paso|Solución|
 |---------|---------------------------------|
-| 1) Los datos estan llenos| |
-| |Aparecer mensaje de error|
+| 1) Los datos estan vacios| |
+| 2) El nombre de usuario es un número o utiliza carácteres especiales o empiece con un espacio en blanco|Aparecer mensaje de error|
 | |Volver a la opción de llenar datos|

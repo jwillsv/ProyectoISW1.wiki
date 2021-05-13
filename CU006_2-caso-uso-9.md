@@ -15,4 +15,4 @@
 ## Flujo.
 |Actor|Sistema|
 |---------|---------------------------------|
-| 1) Modificar un plan seleccionado||
+| 1) Modificar un plan seleccionado|Generar los registros cambiados|

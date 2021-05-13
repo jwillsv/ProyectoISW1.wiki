@@ -24,6 +24,6 @@
 ## Excepción.
 |Paso|Solución|
 |---------|---------------------------------|
-| 1) Los datos estan vacios|Aparecer mensaje de error y permitir el seguimiento de llenar datos|
-| 2) Las fecha de inicio es igual o menor al día actual|Aparecer mensaje de error y permitir el seguimiento de llenar datos|
-|3) Las fecha final no puede ser igual o menor a la fecha de inicio  |Aparecer mensaje de error y permitir el seguimiento de llenar datos|
+| 1) Los datos estan vacios|Aparecer mensaje de error; Llenar todos los campos|
+| 2) Las fecha de inicio es igual o menor al día actual|Aparecer mensaje de error; cambiar la fecha de inicio de viaje|
+|3) Las fecha final no puede ser igual o menor a la fecha de inicio  |Aparecer mensaje de error; cambiar la fecha de fin de viaje|

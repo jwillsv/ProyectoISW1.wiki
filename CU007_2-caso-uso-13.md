@@ -23,6 +23,6 @@
 ## Excepción.
 |Paso|Solución|
 |---------|---------------------------------|
-| 1) Los datos estan vacios| Aparecer mensaje de error y permitir el seguimiento de llenar datos|
-| 2) El usuario es un número, carácter especial o comienza con una cadena vacia|Aparecer mensaje de error y permitir el seguimiento de llenar datos|
-| 3) La contraseña no coincide con su verificación|Aparecer mensaje de error y permitir el seguimiento de llenar datos|
+| 1) Los datos estan vacios| Aparecer mensaje de error; Llenar todas las casillas|
+| 2) El usuario no es un nombre (Posee números, carácter especial o comienza con una cadena vacia)|Aparecer mensaje de error; volver a digitar el nombre|
+| 3) La contraseña no coincide con su verificación|Aparecer mensaje de error; Volver a digitar la contraseña y en la casilla de verificación (Deben ser iguales)|

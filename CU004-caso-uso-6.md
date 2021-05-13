@@ -10,7 +10,7 @@
 |Requerimiento Base|RQ004|
 |Precondicion/es|Mostrar las casillas de los pasajes y hospedaje vacios, los nombres de los lugares, recuerdos e integrantes de los equipajes respectivos; Deben aparecer dentro de las tablas; con las casillas de los gastos vacios|
 |PostConiciones/es|Aplicar las comparaciones entre los gastos propuestos en el plan  y Guardar la información dentro de un archivo de texto|
-|Mocup|Muestra las casillas y las tablas con los nombres de las actividades, recuerdos e integrantes de equipaje (Muy similar cuando agregaba los gastos al hacer el plan de viajes) ![COR64](https://user-images.githubusercontent.com/79289703/118186602-8ab5bd80-b403-11eb-85b7-f71cf45381a9.PNG) El otro Mockup muestra una ventana emergente para asignar los gastos reales (Caso para los lugares, recuerdos y equipaje) ![N2](https://user-images.githubusercontent.com/79289703/118187347-6d352380-b404-11eb-86a9-85b6190d0a25.PNG) |
+|Mocup|Muestra las casillas y las tablas con los nombres de las actividades, recuerdos e integrantes de equipaje (Muy similar cuando agregaba los gastos al hacer el plan de viajes) ![COR64](https://user-images.githubusercontent.com/79289703/118186602-8ab5bd80-b403-11eb-85b7-f71cf45381a9.PNG) El otro Mockup muestra una ventana emergente para asignar los gastos reales (Caso para los lugares, recuerdos y equipaje)![N2](https://user-images.githubusercontent.com/79289703/118187347-6d352380-b404-11eb-86a9-85b6190d0a25.PNG) |
 
 ## Flujo.
 |Actor|Sistema|

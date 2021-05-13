@@ -5,11 +5,11 @@
 |Nombre|Asignar los gastos reales para comparar con los propuetos antes del viaje|
 |Descripción|Persistir la información de los gastos reales del viaje, permitiendo comparar con los gastos propuestos en el plan de viajes. Debe guardarse la información comparada en un archivo de texto |
 |Datos de entrada|Valor real de los pasajes, valor real del hospedaje, valor real de los lugar (Lista), valor real del recuerdos (Lista)|
-|Datos de salida|Valor real de los pasajes, valor real del hospedaje, valor real de los lugar (Lista), valor real del recuerdos (Lista), Comparativa del gasto de los pasajes, comparativa del gasto del hospedaje, comparativa del gasto de los lugares, comparativa del gasto de los recuerdos (Guardados en un archivo.txt) |
+|Datos de salida|Ninguno|
 |Actor|Usuario|
 |Requerimiento Base|RQ004|
 |Precondicion/es|Mostrar las casillas de los pasajes y hospedaje vacios, los nombres de los lugares, recuerdos e integrantes de los equipajes respectivos; Deben aparecer dentro de las tablas; con las casillas de los gastos vacios|
-|PostConiciones/es|Guardar la información dentro de un archivo de texto|
+|PostConiciones/es|Aplicar las comparaciones entre los gastos propuestos en el plan  y Guardar la información dentro de un archivo de texto|
 |Mocup|Muestra las casillas y las tablas con los nombres de las actividades, recuerdos e integrantes de equipaje (Muy similar cuando agregaba los gastos al hacer el plan de viajes) ![COR64](https://user-images.githubusercontent.com/79289703/118186602-8ab5bd80-b403-11eb-85b7-f71cf45381a9.PNG) El otro Mockup muestra una ventana emergente para asignar los gastos reales (Caso para los lugares, recuerdos y equipaje) ![N2](https://user-images.githubusercontent.com/79289703/118187347-6d352380-b404-11eb-86a9-85b6190d0a25.PNG) |
 
 ## Flujo.

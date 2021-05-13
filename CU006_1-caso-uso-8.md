@@ -15,4 +15,4 @@
 ## Flujo.
 |Actor|Sistema|
 |---------|---------------------------------|
-| 1) Limpiar los gastos propuestos||
+| 1) Limpiar la información del archivo|Borrar la información del archivo de texto |

@@ -10,7 +10,7 @@
 |Requerimiento Base|RQ006|
 |Precondicion/es|Mostrar el listado de los planes de viajes creados, Teniendo la opción de modificar, limpiar el plan de viajes|
 |PostConiciones/es|Aparecera el registro buscado|
-|Mocup|Muestra la tabla con los respectivos planes de viajes, permitiendo modificar, y hacer la comparación (Gastos reales)![CO6](https://user-images.githubusercontent.com/79289703/117894588-451db700-b282-11eb-9b30-dca5ff414923.PNG)|
+|Mocup|Muestra  ![C064](https://user-images.githubusercontent.com/79289703/118076452-cd31b880-b377-11eb-860a-6ae514c22f2e.PNG)|
 
 ## Flujo.
 |Actor|Sistema|

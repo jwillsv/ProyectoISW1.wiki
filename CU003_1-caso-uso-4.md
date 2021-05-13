@@ -27,5 +27,5 @@
 |---------|---------------------------------|
 | 1) El valor del hospedaje no es un entero|Aparecer mensaje de error; Volver a digitar el valor del hospedaje|
 | 2) el valor de los pasajes no es un entero|Aparecer mensaje de error; Volver a digitar el valor de los pasajes|
-| 3) los nombres de los recuerdos y lugares debe no es una palabra (Empieza con un espacio en blanco, tiene carácteres espaciales, tiene números y letras con tildes)|Aparecer mensaje de error y permitir el seguimiento de llenar datos|
-| 4) El monto de los lugares, recuerdos e equipaje no son un entero|Aparecer mensaje de error y permitir el seguimiento de llenar datos|4
+| 3) Los nombres de los recuerdos y lugares no es una palabra (Empieza con un espacio en blanco, tiene carácteres espaciales, tiene números y letras con tildes)|Aparecer mensaje de error y permitir el seguimiento de llenar datos|
+| 4) El monto de los lugares, recuerdos y equipaje no son un entero|Aparecer mensaje de error; Volver a digitar los montos|

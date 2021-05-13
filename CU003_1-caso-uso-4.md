@@ -17,7 +17,7 @@
 |---------|---------------------------------|
 |1) Seleccionar el tipo de vehiculo al que irá ||
 |2) Asignar los costos de los pasajes, hospedaje, equipaje (Por cada integrante), lugares y recuerdos|Debe reconocer los nombres como cadenas|
-|3) Terminar proceso del plan (Caso gastos propuestos)|Los costos deben reconocerse como valores punto flotante|
+|3) Terminar proceso del plan (Caso gastos propuestos)|Los costos deben reconocerse como enteros|
 ||Validar que las casillas de pasajes y hospedaje deben estan llenos|
 ||En el caso de la tabla del equipaje de los integrantes, validar que esten las casillas del monto esten llenos|
 

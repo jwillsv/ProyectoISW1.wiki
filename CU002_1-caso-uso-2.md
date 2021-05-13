@@ -24,4 +24,4 @@
 |---------|---------------------------------|
 | 1) Los datos estan vacios| |
 | 2) El peso es una cadena|Aparecer mensaje de error y permite |
-| 3) El nombre del integrante es un número |Volver a la opción de llenar datos|
+| 3) El nombre del integrante es un número |Aparecer mensaje de error y permitir el seguimiento de llenar datos|

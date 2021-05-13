@@ -1,2 +1,3 @@
 - [[Requerimientos]]
-- [Casos de uso](/_sidebar/inicio)
+- [[Casos de uso]]
+-[](/_sidebar/inicio)

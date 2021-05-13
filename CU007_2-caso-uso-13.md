@@ -5,7 +5,7 @@
 |Nombre|Creación del usuario|
 |Descripción|Sección que permite la creación de nuevos usuarios para acceder a la aplicación del plan de viajes|
 |Datos de entrada|Nombre del usuario, contraseña del usuario, Verificación de la contraseña|
-|Datos de salida|Ninguno|
+|Datos de salida|Registro de usuario creado|
 |Actor|Usuario|
 |Requerimiento Base|RQ007|
 |Precondicion/es|Las casillas del nombre y la contraseña y la verificación de este estan vacias|
@@ -23,6 +23,6 @@
 ## Excepción.
 |Paso|Solución|
 |---------|---------------------------------|
-| 1) Los datos estan llenos| |
-| |Aparecer mensaje de error|
-| |Volver a la opción de llenar datos|
+| 1) Los datos estan vacios| Aparecer mensaje de error y permitir el seguimiento de llenar datos|
+| 2) El usuario es un número, carácter especial o comienza con una cadena vacia|Aparecer mensaje de error y permitir el seguimiento de llenar datos|
+| 3) La contraseña no coincide con su verificación|Aparecer mensaje de error y permitir el seguimiento de llenar datos|

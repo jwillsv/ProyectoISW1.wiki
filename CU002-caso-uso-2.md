@@ -22,6 +22,6 @@
 ## Excepción.
 |Paso|Solución|
 |---------|---------------------------------|
-| 1) Los datos estan vacios| |
-| 2) El peso es una cadena|Aparecer mensaje de error y permite |
-| 3) El nombre del integrante es un número |Aparecer mensaje de error y permitir el seguimiento de llenar datos|
+| 1) Los datos estan vacios|Aparece mensaje de error; Llenar todos las casillas|
+| 2) El peso del equipaje no es número de punto flotante|Aparecer mensaje de error; volver a digitar peso del equipaje |
+| 3) El nombre del integrante no es un nombre (Posee carácteres especiales, numeros y empeiza con espacio vacio) |Aparecer mensaje de error; volver a digitar el nombre|

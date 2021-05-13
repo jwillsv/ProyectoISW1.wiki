@@ -10,7 +10,7 @@
 |Requerimiento Base|RQ004|
 |Precondicion/es|Mostrar las casillas de los pasajes y hospedaje vacios, los nombres de los lugares, recuerdos e integrantes de los equipajes respectivos; Deben aparecer dentro de las tablas; con las casillas de los gastos vacios|
 |PostConiciones/es|Guardar la información dentro de un archivo de texto|
-|Mocup|Muestra las casillas y las tablas con los nombres de las actividades, recuerdos e integrantes de equipaje (Muy similar cuando agregaba los gastos al hacer el plan de viajes) ![CO4](https://user-images.githubusercontent.com/79289703/117853442-08d06380-b24e-11eb-9cb6-9ae529cf1f99.PNG) Otro Mockup son las ventanas para añadir la información de los lugares, recuerdos y equipaje |
+|Mocup|Muestra las casillas y las tablas con los nombres de las actividades, recuerdos e integrantes de equipaje (Muy similar cuando agregaba los gastos al hacer el plan de viajes) ![CO4](https://user-images.githubusercontent.com/79289703/117853442-08d06380-b24e-11eb-9cb6-9ae529cf1f99.PNG) Otro Mockup son las ventanas para añadir la información de los lugares, recuerdos y equipaje ![N2](https://user-images.githubusercontent.com/79289703/118160922-93e36200-b3e4-11eb-83fc-7c89ec944b56.PNG) |
 
 ## Flujo.
 |Actor|Sistema|

@@ -1,4 +1,4 @@
-## Primer caso de uso (Requerimiento 6).
+## Segundo caso de uso (Requerimiento 6).
 |Campo|Información|
 |---------|----------------------------------------------------|
 |Autor|Jason Stephen Wills Vargas|

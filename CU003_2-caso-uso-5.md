@@ -15,8 +15,8 @@
 ## Flujo.
 |Actor|Sistema|
 |---------|---------------------------------|
-|1) Digitar el monto correspondiente ||
+|1) Digitar el monto correspondiente | Validar que el monto sea un entero|
 ## Excepción.
 |Paso|Solución|
 |---------|---------------------------------|
-| 1) El monto es una cadena|Aparecer mensaje de error y permitir el seguimiento de llenado de datos|
+| 1) El monto no es un entero|Aparecer mensaje de error; volver a digitar el monto|

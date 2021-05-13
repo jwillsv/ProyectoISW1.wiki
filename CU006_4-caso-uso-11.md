@@ -16,3 +16,9 @@
 |Actor|Sistema|
 |---------|---------------------------------|
 ||Generar la lista de los planes creados|
+
+## Excepción.
+|Paso|Solución|
+|---------|---------------------------------|
+|1) El ID de consulta esta vacio|Aparecer mensaje, no se encontro registro |
+|1) El ID es una cadena|Aparecer mensaje |

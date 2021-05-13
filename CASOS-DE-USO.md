@@ -10,5 +10,7 @@
 |[CU005](./CU005-caso-uso-7)|Seleccionar los paises recomendados para el viaje|Baja|
 |[CU006_1](./CU006_1-caso-uso-8)|Limpiar el archivo de texto del plan de viajes|Media|
 |[CU006_2](./CU006_2-caso-uso-9)|Modificar plan de viajes seleccionado|Media|
-|[CU007_1](./CU007_1-caso-uso-10)|Ingreso de Usuario|Alta|
-|[CU007_2](./CU007_2-caso-uso-11)|Crear Usuario|Alta|
+|[CU006_3](./CU006_3-caso-uso-10)|Modificar plan de viajes seleccionado|Media|
+|[CU006_4](./CU006_4-caso-uso-11)|Modificar plan de viajes seleccionado|Media|
+|[CU007_1](./CU007_1-caso-uso-12)|Ingreso de Usuario|Alta|
+|[CU007_2](./CU007_2-caso-uso-13)|Crear Usuario|Alta|

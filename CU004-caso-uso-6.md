@@ -16,14 +16,15 @@
 |Actor|Sistema|
 |---------|---------------------------------|
 |1) Asignar los costos de los pasajes, hospedaje, equipaje (Por cada integrante), lugares y recuerdos||
-|2) Terminar el proceso de comparaciones de gastos del plan propuestos|Los costos deben reconocerse como valores punto flotante|
-||Validar que todas las casillas deben estar llenas|
+|2) Terminar el proceso de comparaciones de gastos del plan propuestos|Los costos deben reconocerse como enteros|
+||Validar que todas las casillas deben estar llenos|
 ||Guardar la información: Gastos del hospedaje y pasaje, gastos de los pesos del equipaje (Por integrante) y los nombres y gastos de los lugares y recuerdos del país |
 
 
 ## Excepción.
 |Paso|Solución|
 |---------|---------------------------------|
-| 1) Los datos estan vacios| |
-|2) Los costos son una cadena |Aparecer mensaje de error|
-| |Volver a la opción de llenar datos|
+| 1) Los datos estan vacios|Aparecer mensaje de error y permitir el seguimiento de llenar datos |
+| 2) El valor del hospedaje no es un entero|Aparecer mensaje de error y permitir el seguimiento de llenar datos |
+| 3) el valor de los pasajes no es un entero|Aparecer mensaje de error y permitir el seguimiento de llenar datos|
+| 4) El monto de los los lugares, recuerdos e equipaje no son un entero|Aparecer mensaje de error y permitir el seguimiento de llenar datos|

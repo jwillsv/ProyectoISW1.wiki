@@ -3,7 +3,7 @@
 |---------|----------------------------------------------------|
 |Autor|Jason Stephen Wills Vargas|
 |Nombre|Creación del usuario|
-|Descripción|Sección que permite la creación de nuevos usuarios para acceder a la aplicación del plan de viajes|
+|Descripción|Registrar un nuevo usuario dentro del sistema del planificador de viaje, para permitir un acceso al planificador de viajes|
 |Datos de entrada|Nombre del usuario, contraseña del usuario, Verificación de la contraseña|
 |Datos de salida|Registro de usuario creado|
 |Actor|Usuario|

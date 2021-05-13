@@ -24,6 +24,6 @@
 ## Excepción.
 |Paso|Solución|
 |---------|---------------------------------|
-| 1) Los datos estan llenos| |
-| |Aparecer mensaje de error|
+| 1) Los datos estan vacios| |
+|2) Los costos son una cadena |Aparecer mensaje de error|
 | |Volver a la opción de llenar datos|

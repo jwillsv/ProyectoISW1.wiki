@@ -2,8 +2,7 @@
 |Código|Descripción|Prioridad|
 |-----------|------------------|-----------|
 |[CU001](./CU001-caso-uso-1)|Selección de destino y las fechas estimadas de inicio y fin de viaje|Baja|
-|[CU002_1](./CU002_1-caso-uso-2)|Añadir los integrantes que poseen equipaje y su peso total|Media|
-|[CU002_2](./CU002_2-caso-uso-3)|Mostrar los integrantes, y el peso total de los equipajes (Un equipaje por integrante)|Media|
+|[CU002](./CU002-caso-uso-2)|Añadir los integrantes que poseen equipaje y su peso total|Media|
 |[CU003_1](./CU003_1-caso-uso-4)|Añadir los gastos totales del viaje a hacer|Alta|
 |[CU003_2](./CU003_2-caso-uso-5)|Ingresar un monto de reserva para posibles emergencias dentro del viaje|Alta|
 |[CU004](./CU004-caso-uso-6)|Añadir los gastos reales del viaje realizado|Alta|

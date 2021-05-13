@@ -23,7 +23,7 @@
 ## Excepción.
 |Paso|Solución|
 |---------|---------------------------------|
-| 1) Los datos estan vacios|Aparecer mensaje de error y permitir el seguimiento de llenar datos |
-| 2) El valor del hospedaje no es un entero|Aparecer mensaje de error y permitir el seguimiento de llenar datos |
-| 3) el valor de los pasajes no es un entero|Aparecer mensaje de error y permitir el seguimiento de llenar datos|
-| 4) El monto de los los lugares, recuerdos e equipaje no son un entero|Aparecer mensaje de error y permitir el seguimiento de llenar datos|
+| 1) Los datos estan vacios|Aparecer mensaje de error; LLenar todas las casillas|
+| 2) El valor del hospedaje no es un entero|Aparecer mensaje de error; Digitar el nuevamente el valor del hospedaje|
+| 3) el valor de los pasajes no es un entero|Aparecer mensaje de error; Digitar nuevamente el valor de los pasajes|
+| 4) El monto de los los lugares, recuerdos e equipaje no son un entero|Aparecer mensaje de error; volver a digitar los montos respectivos|

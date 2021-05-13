@@ -1,3 +1,3 @@
 - [[Requerimientos]]
 - [[Casos de uso]]
-- [Inicio](/_sidebar/inicio)
+- [Home](/_sidebar/inicio)

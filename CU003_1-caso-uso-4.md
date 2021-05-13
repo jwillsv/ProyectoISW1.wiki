@@ -4,13 +4,13 @@
 |Autor|Jason Stephen Wills Vargas|
 |Nombre|Asignar los gastos posibles del viaje (Valor de pasajes, hospedaje, visita de lugares turisticos y los recuerdos del viaje)|
 |Descripción|Ingresar la información de los gastos que se aplicaran dentro del viaje, indicando el valor de los pasajes y hospedaje, los lugares donde va a ir, los recuerdos que va a comprar. La información debe guardarse dentro de un archivo de texto |
-|Datos de entrada|Valor de los pasajes, valor del hospedaje, nombre del lugar (Lista), valor del lugar (Lista), nombre del recuerdo (Lista), valor del recuerdo (Lista), valor del equipaje de cada integrante (Lista)|
-|Datos de salida|Valor de los pasajes, valor del hospedaje, nombre del lugar, valor del lugar, nombre del recuerdo, valor del recuerdo valor del equipaje de cada integrante (Guardados en un archivo txt)|
+|Datos de entrada|Valor de los pasajes, valor del hospedaje, nombre del lugar (Lista), valor del lugar (Lista), nombre del recuerdo (Lista), valor del recuerdo (Lista)|
+|Datos de salida|Valor de los pasajes, valor del hospedaje, nombre del lugar, valor del lugar, nombre del recuerdo, valor del recuerdo (Guardados en un archivo txt)|
 |Actor|Usuario|
 |Requerimiento Base|RQ003|
 |Precondicion/es|Mostrar las casillas de los pasajes y hospedaje vacios, las tablas de los costos de los lugares y recuerdos y el equipaje de los integrantes vacios (El listado de los integrantes debe aparecer cuando inicie esta ventana) y presentar el listado del tipo de vehiculo en el que irá|
 |PostConiciones/es|Guardar la información dentro de un archivo de texto|
-|Mocup|Muestra las casillas y las tablas para nombrar las actividades, recuerdos, y los gastos en general del viaje![CO3](https://user-images.githubusercontent.com/79289703/117853244-cdce3000-b24d-11eb-9f23-8fd13b44ec1d.PNG))|
+|Mocup|Muestra las casillas y las tablas para nombrar las actividades, recuerdos, y los gastos en general del viaje![CO31](https://user-images.githubusercontent.com/79289703/118066493-72db2c80-b364-11eb-889c-9d933a7ad59e.PNG)|
 
 ## Flujo.
 |Actor|Sistema|

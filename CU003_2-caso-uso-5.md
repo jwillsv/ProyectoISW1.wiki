@@ -10,7 +10,7 @@
 |Requerimiento Base|RQ003|
 |Precondicion/es|La casilla del monto de emergencia queda vacio|
 |PostConiciones/es|Guardar la información dentro de un archivo de texto|
-|Mocup|Muestra las casillas y las tablas para nombrar las actividades, recuerdos, y los gastos en general del viaje![CO3](https://user-images.githubusercontent.com/79289703/117853244-cdce3000-b24d-11eb-9f23-8fd13b44ec1d.PNG))|
+|Mocup|Muestra las casillas y las tablas para nombrar las actividades, recuerdos, y los gastos en general del viaje![CO32](https://user-images.githubusercontent.com/79289703/118065871-55f22980-b363-11eb-8943-d42eebc17ca8.PNG)|
 
 ## Flujo.
 |Actor|Sistema|

@@ -15,10 +15,12 @@
 ## Flujo.
 |Actor|Sistema|
 |---------|---------------------------------|
+|Digitar el código de identificación (ID)|Validar que el ID sea un entero|
+||Buscar el ID dentro de los registros generados|
 ||Generar la lista de los planes creados|
 
 ## Excepción.
 |Paso|Solución|
 |---------|---------------------------------|
-|1) El ID de consulta esta vacio|Aparecer mensaje, no se encontro registro |
-|1) El ID es una cadena|Aparecer mensaje |
+|1) El ID de consulta esta vacio||
+|1) El ID no es un entero|Aparecer mensaje: El registro no existe|

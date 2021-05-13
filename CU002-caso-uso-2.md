@@ -10,7 +10,7 @@
 |Requerimiento Base|RQ002|
 |Precondicion/es|En la tabla de los integrantes y pesos de equipaje (Por cada integrante un equipaje) esten vacios, las casillas que permiten añadir  los nombres de los integrantes y los pesos totales de los equipajes (Por cada integrante un equipaje) deben estar vacias.   |
 |PostConiciones/es|Actualizar la tabla y vaciar las casillas de almacenado de información (Peso equipaje e integrante)|
-|Mocup| Muestra el nombre del integrante a digitar y el peso total del equipaje![C021](https://user-images.githubusercontent.com/79289703/118176963-b337ba80-b3f7-11eb-9f22-b064a79b1e6e.PNG) Otro Mockup es la ventana que aparece al pulsar el boton "añadir" para almacenar la información dentro de la tabla (Nombre integrante y peso del equipaje) ![N21](https://user-images.githubusercontent.com/79289703/118177450-51c41b80-b3f8-11eb-9c8e-f61e880c689b.PNG)|
+|Mocup| Muestra el nombre del integrante a digitar y el peso total del equipaje![C021](https://user-images.githubusercontent.com/79289703/118176963-b337ba80-b3f7-11eb-9f22-b064a79b1e6e.PNG) Otro Mockup es la ventana que aparece al pulsar el boton "añadir" para almacenar la información dentro de la tabla (Nombre integrante y peso del equipaje) ![N21](https://user-images.githubusercontent.com/79289703/118177881-e890d800-b3f8-11eb-8eb6-fe393257611b.PNG)|
 
 ## Flujo.
 |Actor|Sistema|

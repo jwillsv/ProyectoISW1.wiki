@@ -17,4 +17,3 @@
 |---------|---------------------------------|
 | 1) Limpiar los gastos propuestos||
 | 2) Modificar un plan seleccionado||
-| 3) Permite salir de la plataforma de los planes de viajes|Genera los planes que han sido creados por el usuario |

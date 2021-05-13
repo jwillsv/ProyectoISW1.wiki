@@ -23,6 +23,6 @@
 ## Excepción.
 |Paso|Solución|
 |---------|---------------------------------|
-| 1) Los datos estan llenos| |
-| |Aparecer mensaje de error|
-| |Volver a la opción de llenar datos|
+| 1) Los datos estan vacios| Aparecer mensaje de error y permitir el seguimiento de llenar datos|
+| 2) El usuario es un número, carácter especial o comienza con una cadena vacia|Aparecer mensaje de error y permitir el seguimiento de llenar datos|
+| 3) La información no se encuentra|Aparecer mensaje de error y permitir el seguimiento de llenar datos|

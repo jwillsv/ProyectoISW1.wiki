@@ -3,7 +3,7 @@
 |---------|----------------------------------------------------|
 |Autor|Jason Stephen Wills Vargas|
 |Nombre|Asignar los gastos posibles del viaje (Valor de pasajes, hospedaje, visita de lugares turisticos y los recuerdos del viaje)|
-|Descripción|Persistir la información de los gastos que se aplicaran dentro del viaje, indicando el valor de los pasajes y hospedaje, los lugares donde va a ir, los recuerdos que va a comprar. La información debe guardarse dentro de un archivo de texto |
+|Descripción|Ingresar la información de los gastos que se aplicaran dentro del viaje, indicando el valor de los pasajes y hospedaje, los lugares donde va a ir, los recuerdos que va a comprar. La información debe guardarse dentro de un archivo de texto |
 |Datos de entrada|Valor de los pasajes, valor del hospedaje, nombre del lugar (Lista), valor del lugar (Lista), nombre del recuerdo (Lista), valor del recuerdo (Lista), valor del equipaje de cada integrante (Lista)|
 |Datos de salida|Valor de los pasajes, valor del hospedaje, nombre del lugar, valor del lugar, nombre del recuerdo, valor del recuerdo valor del equipaje de cada integrante (Guardados en un archivo txt)|
 |Actor|Usuario|

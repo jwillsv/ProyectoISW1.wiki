@@ -10,8 +10,7 @@
 |Requerimiento Base|RQ007|
 |Precondicion/es|Las casillas del nombre y la contraseña y la verificación de este estan vacias|
 |PostConiciones/es|Debe generarse el usuario para poder entrar a la aplicación|
-|Mocup|Muestra la pantalla de creación de usuario                                                                                                        
-![req72](https://user-images.githubusercontent.com/79289703/116187613-75dee780-a6eb-11eb-93a8-d1b9bb44f240.PNG)|
+|Mocup|Muestra la pantalla de creación de usuario donde se muestra el nombre del usuario, contraseña y la verificación de está ![req72](https://user-images.githubusercontent.com/79289703/116187613-75dee780-a6eb-11eb-93a8-d1b9bb44f240.PNG)|
 
 ## Flujo.
 |Actor|Sistema|

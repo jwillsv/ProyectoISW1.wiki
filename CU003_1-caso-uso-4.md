@@ -10,7 +10,7 @@
 |Requerimiento Base|RQ003|
 |Precondicion/es|Mostrar las casillas de los pasajes y hospedaje vacios, las tablas de los costos de los lugares,recuerdos y del equipaje de los integrantes deben estar vacios (El listado de los integrantes debe aparecer cuando inicie esta ventana) y presentar el listado del tipo de vehiculo en el que irá|
 |PostConiciones/es|Guardar la información dentro de un archivo de texto|
-|Mocup|Muestra las casillas y las tablas para nombrar las actividades, recuerdos, y los gastos en general del viaje![CO31](https://user-images.githubusercontent.com/79289703/118159145-482fb900-b3e2-11eb-92f5-28d8d86c0602.PNG) Otro Mockups son las ventanas para añadir la información los nombres y montos (Caso para lugares y recuerdos)  y solo los costos en caso del equipaje ![N1](https://user-images.githubusercontent.com/79289703/118159382-9349cc00-b3e2-11eb-99c1-67cf626033fa.PNG) ![N2](https://user-images.githubusercontent.com/79289703/118159425-9ba20700-b3e2-11eb-8641-46161ccc3b3b.PNG) |
+|Mocup|Muestra las casillas y las tablas para nombrar las actividades, recuerdos, y los gastos en general del viaje![CO31](https://user-images.githubusercontent.com/79289703/118159145-482fb900-b3e2-11eb-92f5-28d8d86c0602.PNG) Otro Mockups son las ventanas para añadir la información los nombres y montos (Caso para lugares y recuerdos)  y solo los costos en caso del equipaje  ![N12](https://user-images.githubusercontent.com/79289703/118159887-3569b400-b3e3-11eb-87df-e4978c2553b9.PNG)|
 
 ## Flujo.
 |Actor|Sistema|

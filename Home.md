@@ -9,3 +9,6 @@ La aplicación del planificador de viajes tiene como objetivo, armar un viaje, i
 |Netbeans IDE|Apache Netbeans 12.3 - Netbeans 8.2 RC|
 |Servidor Tomcat|Tomcat 9.0.4.5|
 |Framework Primefaces|Primefaces 8.0|
+
+Desarrollador: JASON STEPHEN WILLS VARGAS
+Usuario al que se le entregara: HERNEY JACOB SALOMON PATRIC SAAVEDRA MORALES

@@ -1,1 +1,1 @@
-|Codigo](https://github.com/jwillsv/ProyectoISW1/tree/master)|Acceso al código|
+https://github.com/jwillsv/ProyectoISW1/tree/master

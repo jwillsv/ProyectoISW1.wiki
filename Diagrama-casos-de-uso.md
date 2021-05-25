@@ -1,4 +1,4 @@
 ### DIAGRAMA DE CLASES (CONCEPTOS).
 |Diagrama|
 |---------------------------------------------------------------------------------------------------------------|
-|![image](https://user-images.githubusercontent.com/79289703/119039586-0bcc0200-b97a-11eb-82fc-2a8f95bf071f.png)|
+|![image](https://user-images.githubusercontent.com/79289703/119037244-5730e100-b977-11eb-8315-f9d9c66dc36c.png)|
